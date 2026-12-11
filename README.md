@@ -23,6 +23,7 @@ git clone https://github.com/zakariaebnemahmud/IP-Info
 ## 🚀 Run the Tool
 
 ```bash
+cd IP-Info
 python ipinfo.py
 ```
 
